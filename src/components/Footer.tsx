@@ -1,4 +1,4 @@
-import { NAV_LINKS, SITE } from '../data/site'
+import { NAV_LINKS, SERVICES, SITE } from '../data/site'
 import { Logo } from './Logo'
 
 export function Footer() {
@@ -11,7 +11,16 @@ export function Footer() {
             <p className="mt-5 pl-1 text-sm font-semibold uppercase tracking-[0.5em]">Creatives</p>
           </div>
 
-          <div className="grid grid-cols-2 gap-12 text-sm font-medium">
+          <div className="grid grid-cols-2 gap-10 text-sm font-medium sm:grid-cols-3">
+            <ul className="space-y-3">
+              {SERVICES.map((sv) => (
+                <li key={sv.slug}>
+                  <a href={`/${sv.slug}`} className="transition-opacity hover:opacity-60">
+                    {sv.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
             <ul className="space-y-3">
               {NAV_LINKS.map((l) => (
                 <li key={l.href}>

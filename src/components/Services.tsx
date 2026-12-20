@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { SERVICES } from '../data/site'
 import { Reveal } from './Reveal'
 
@@ -27,6 +28,12 @@ export function Services() {
                 <p className="mt-5 max-w-md text-base font-medium leading-relaxed text-ink-soft transition-colors duration-500 group-hover:text-paper/75">
                   {s.blurb}
                 </p>
+                <Link
+                  to={`/${s.slug}`}
+                  className="mt-6 inline-block text-[0.7rem] font-semibold uppercase tracking-[0.26em] underline decoration-2 underline-offset-8"
+                >
+                  Explore {s.title} →
+                </Link>
               </div>
               <ul className="flex flex-wrap content-start gap-3 md:col-span-6 md:justify-end md:pt-3">
                 {s.items.map((item) => (

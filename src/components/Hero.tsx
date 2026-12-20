@@ -11,7 +11,7 @@ export function Hero() {
       </p>
 
       <h1 className="m-0">
-        <span className="sr-only">Shloq Creatives</span>
+        <span className="sr-only">Shloq Creatives: digital marketing, social media management and graphic design agency</span>
         <Logo className="w-[min(82vw,760px)] animate-float text-ink" />
       </h1>
 

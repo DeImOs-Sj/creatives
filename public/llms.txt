@@ -1,0 +1,21 @@
+# Shloq Creatives
+
+> Shloq Creatives is a digital marketing, social media management and graphic design agency in India. We help businesses get found online, stay consistent on social media and build brands that look unmistakably like themselves. We also design and launch websites.
+
+## Services
+
+- [Digital Marketing](https://shloq.vercel.app/digital-marketing): Meta and Google ads, SEO and Google Business Profile, landing pages, email and WhatsApp campaigns, analytics and monthly reporting.
+- [Social Media Management](https://shloq.vercel.app/social-media-management): Content strategy and calendar, reels, carousels and stories, posting and scheduling, community management and monthly reviews for Instagram, Facebook, LinkedIn and YouTube.
+- [Graphic Design](https://shloq.vercel.app/graphic-design): Logos and brand identity, social media creatives, posters, flyers and brochures, packaging and labels, pitch decks.
+
+## Key pages
+
+- [Home](https://shloq.vercel.app/): Overview, featured work, FAQs and contact form.
+- [Frequently asked questions](https://shloq.vercel.app/#faq): Pricing approach, timelines, who we work with, how to get started.
+- [Contact](https://shloq.vercel.app/#contact): Enquiry form, phone, WhatsApp and email.
+
+## Contact
+
+- Phone / WhatsApp: +91 88888 90180
+- Email: shlokjagtap2012@gmail.com
+- Website: https://shloq.vercel.app

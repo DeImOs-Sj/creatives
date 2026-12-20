@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router'
 import { NAV_LINKS } from '../data/site'
 import { Logo } from './Logo'
 
@@ -20,9 +21,9 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between px-6 lg:px-10">
-        <a href="#top" aria-label="Shloq Creatives, back to top" className="block">
+        <Link to="/" aria-label="Shloq Creatives, home" className="block">
           <Logo className="h-9 text-ink transition-transform duration-300 hover:-rotate-3 hover:scale-105" />
-        </a>
+        </Link>
 
         <ul className="hidden items-center gap-10 md:flex">
           {NAV_LINKS.map((l) => (
@@ -39,7 +40,7 @@ export function Navbar() {
         </ul>
 
         <a
-          href="#contact"
+          href="/#contact"
           className="hidden rounded-full bg-ink px-6 py-3 text-[0.68rem] font-semibold uppercase tracking-[0.26em] text-paper transition-transform duration-300 hover:scale-105 md:inline-block"
         >
           Let’s talk

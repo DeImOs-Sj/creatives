@@ -5,19 +5,25 @@ export const SITE = {
   phoneHref: 'tel:+918888890180',
   whatsappHref: 'https://wa.me/918888890180',
   email: 'shlokjagtap2012@gmail.com',
+  /** Canonical origin. Change this when you move to a custom domain. */
+  url: 'https://shloq.vercel.app',
+  /** Add your city (e.g. 'Pune') to localise titles, schema and copy. Leave '' until you decide. */
+  city: '',
+  country: 'IN',
 } as const
 
 export const NAV_LINKS = [
-  { label: 'Services', href: '#services' },
-  { label: 'Work', href: '#work' },
-  { label: 'Websites', href: '#websites' },
-  { label: 'About', href: '#about' },
-  { label: 'Process', href: '#process' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Work', href: '/#work' },
+  { label: 'Websites', href: '/#websites' },
+  { label: 'About', href: '/#about' },
+  { label: 'FAQ', href: '/#faq' },
+  { label: 'Contact', href: '/#contact' },
 ] as const
 
 export interface Service {
   id: string
+  slug: string
   title: string
   blurb: string
   items: string[]
@@ -26,6 +32,7 @@ export interface Service {
 export const SERVICES: Service[] = [
   {
     id: '01',
+    slug: 'digital-marketing',
     title: 'Digital Marketing',
     blurb:
       'Get in front of the people already looking for what you sell, and turn the attention into enquiries and sales.',
@@ -39,6 +46,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: '02',
+    slug: 'social-media-management',
     title: 'Social Media Management',
     blurb:
       'A feed with a point of view. We plan, create, post and reply, so your brand shows up consistently without you chasing it.',
@@ -52,6 +60,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: '03',
+    slug: 'graphic-design',
     title: 'Graphic Design',
     blurb:
       'Visuals with personality: identities and creatives that look like you and not like everyone else in your category.',

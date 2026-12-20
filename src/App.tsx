@@ -1,29 +1,20 @@
-import { About } from './components/About'
-import { Contact } from './components/Contact'
-import { Footer } from './components/Footer'
-import { Hero } from './components/Hero'
-import { Marquee } from './components/Marquee'
-import { Navbar } from './components/Navbar'
-import { Process } from './components/Process'
-import { Services } from './components/Services'
-import { Websites } from './components/Websites'
-import { Work } from './components/Work'
+import { Route, Routes } from 'react-router'
+import { Layout } from './components/Layout'
+import { SERVICE_PAGES } from './data/seo'
+import Home from './pages/Home'
+import NotFound from './pages/NotFound'
+import ServicePageView from './pages/ServicePageView'
 
 export default function App() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <Marquee />
-        <Services />
-        <Work />
-        <Websites />
-        <About />
-        <Process />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        {SERVICE_PAGES.map((p) => (
+          <Route key={p.slug} path={p.slug} element={<ServicePageView page={p} />} />
+        ))}
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
